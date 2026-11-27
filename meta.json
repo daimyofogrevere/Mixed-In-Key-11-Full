@@ -1,0 +1,24 @@
+{
+  "repo": "mixed-in-key-11-full",
+  "product": "Mixed In Key 11 Full",
+  "product_title": "Mixed In Key 11 Full",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "115-zentool-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "mixed-in-key",
+    "mixed-app",
+    "audio-production",
+    "music-software",
+    "daw-plugins",
+    "how-to-install-mixed",
+    "how-to-setup-mixed",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art"
+}
